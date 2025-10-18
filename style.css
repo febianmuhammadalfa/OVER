@@ -1,0 +1,119 @@
+/* === style.css dengan warna tidak biasa === */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #d9a7c7 0%, #fffcdc 100%);
+  margin: 0;
+  padding: 0;
+  color: #2a2a2a;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  box-shadow: 0 4px 10px rgba(127, 0, 255, 0.4);
+}
+
+header h1 {
+  font-size: 2.2em;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+/* Navigasi */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: #ffe6ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00f7ff;
+  text-shadow: 0 0 5px #00f7ff;
+}
+
+/* Layout utama */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  gap: 20px;
+}
+
+/* Artikel */
+article {
+  flex: 3;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(111, 0, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+
+article:hover {
+  transform: scale(1.02);
+}
+
+article h2 {
+  color: #6a00f4;
+  border-bottom: 3px solid #d400ff;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* Sidebar (aside) */
+aside {
+  flex: 1;
+  background: linear-gradient(180deg, #00c9ff, #92fe9d);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 201, 255, 0.3);
+  text-align: center;
+  color: #1a1a1a;
+}
+
+aside h3 {
+  margin-top: 0;
+  color: #003049;
+}
+
+aside img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 15px 0;
+  border: 3px solid #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+  font-weight: 500;
+  box-shadow: 0 -4px 10px rgba(255, 105, 180, 0.4);
+}
+
+footer p {
+  margin: 0;
+}
